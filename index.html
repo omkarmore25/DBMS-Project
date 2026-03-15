@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h2>Insert Employee</h2>
+
+<form action="insert.php" method="post">
+SSN: <input type="text" name="ssn" required><br><br>
+Salary: <input type="text" name="salary" required><br><br>
+Department No: <input type="text" name="dno" required><br><br>
+
+<input type="submit" value="Insert">
+<input type="reset" value="Clear">
+</form>
+
+<br><br>
+
+<h2>Update Employee</h2>
+
+<form action="update.php" method="post">
+SSN:
+<input type="text" name="ssn" required><br><br>
+
+New Salary:
+<input type="text" name="salary" required><br><br>
+
+<input type="submit" value="Update">
+</form>
+
+<br><br>
+
+<a href="view.php">Display</a>
+
+</div>
+
+</body>
+</html>
